@@ -1,0 +1,57 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+<center>
+    <h1>FILL THE FORM:</h1>
+    <form>
+        <p>
+            <label for="fullName">Name:</label>
+            <input type="text" id="fullName" name="FullName" placeholder="Enter your name" />
+        </p>
+        <p>
+            <label for="emailId">Email:</label>
+            <input type="email" id="emailId" name="EmailID" placeholder="Enter your Mail id" />
+        </p>
+        <p>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" />
+        </p>
+        
+        <h2>GENDER:</h2>
+        <p>
+            <label for="male"><input type="radio" id="male" name="Gender" value="Male" />Male</label>
+            <label for="female"><input type="radio" id="female" name="Gender" value="Female" />Female</label>
+        </p>
+        
+        <h2>SELECT ANY LANGUAGE: </h2>
+        <p>
+            <label for="english"><input type="radio" id="english" name="language" value="English" />English</label><br>
+            <label for="spanish"><input type="radio" id="spanish" name="language" value="Spanish" />Spanish</label><br>
+            <label for="arabic"><input type="radio" id="arabic" name="language" value="Arabic" />Arabic</label>
+        </p>
+        
+        <h2>SELECT THE SUBJECT:</h2>
+        <p>
+            <select name="subject">
+                <option value="">Select</option>
+                <option value="frontend">frontend</option>
+                <option value="backend">backend</option>
+                <option value="full stack">full stack</option>
+            </select>
+        </p>
+        
+        <p>
+            <button type="submit">Submit</button>
+        </p>
+        
+        <p>
+            <a href="index.html">Back to main page</a>
+        </p>
+    </form>
+</center>
+</body>
+</html>
